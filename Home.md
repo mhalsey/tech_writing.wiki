@@ -5,4 +5,4 @@
 | col1 | col2 | col3 |
 --- | --- | --- | 
 
-![Pretty scene in Amsterdam ]
+![Pretty scene in Amsterdam ](link to the pic)
