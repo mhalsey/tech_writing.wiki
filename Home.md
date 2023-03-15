@@ -1,3 +1,6 @@
 # Welcome to the tech_writing wiki!
 
 ## Octothorpe
+
+| col1 | col2 | col3 |
+--- | --- | --- | 
